@@ -1,0 +1,7 @@
+Django==5.0
+djangorestframework
+djangorestframework-simplejwt
+scikit-learn
+numpy
+fairlearn
+psycopg2-binary
